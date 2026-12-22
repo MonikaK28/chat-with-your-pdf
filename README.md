@@ -4,6 +4,16 @@ An AI-powered PDF Question Answering System that allows users to upload PDF docu
 
 Instead of manually searching through lengthy documents, users can simply ask questions and receive relevant, context-based answers.
 
+
+🚀 Live Demo
+
+Try the deployed application here:
+
+👉 Chat with Your PDF – https://chat-with-your-pdf-h2324as6rqgwugftfgqhgs.streamlit.app/
+
+Upload a PDF, ask questions about its content, and receive context-based answers using Retrieval-Augmented Generation (RAG).
+
+    
 ## ✨ Features
 
 - **PDF Upload:** Upload PDF documents through an interactive Streamlit interface.
